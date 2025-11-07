@@ -1,0 +1,226 @@
+h2{
+    text-align: center;
+    color: #333;
+    position: relative;
+    
+}
+h3{
+    text-align: center;
+    color: #666;
+    position: relative;
+}
+img{
+    width: 100px;
+    height: 100px;
+    
+}
+a{
+    text-decoration: none;
+    color: #333;
+}
+a:hover{
+    color: #ff6600;
+    transition: color 0.3s ease;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    background-color: #f2f2f2;
+    padding: 10px;
+    position: relative;
+    
+}
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: 15px; 
+    
+    
+}
+.navigation .nav-links{
+    position: relative;
+    left: 28%;
+}
+.nav-logo{
+ 
+
+}
+body{
+    font-family: Arial, sans-serif;
+
+}
+.nav-button button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    left: 430px;
+
+}
+.nav-button button:hover{
+    background-color: darkred;
+    transition: background-color 0.3s ease;
+}
+input[type="text"]{
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    position: relative;
+    left: 430px;
+
+}
+.Shoes{
+ display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px;
+}
+.Buy{
+    background-color:#333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.Shoes .Images{
+    width: 150px;
+    height: 150px;
+    display: block;
+}
+.Buy:hover{
+    background-color: #555;
+    transition: background-color 0.3s ease;
+}
+.product1-item, .product2-item, .product3-item, .product4-item, .product5-item, .product6-item, .product7-item {
+    
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    
+}
+.product1-item, .product2-item, .product3-item, .product4-item, .product5-item, .product6-item, .product7-item img{
+ 
+}
+.product1-item:hover, .product2-item:hover, .product3-item:hover, .product4-item:hover, .product5-item:hover, .product6-item:hover, .product7-item:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+}
+.product1-item{
+    border: 1px solid #ccc;
+    height: 300px;
+
+    position: relative;
+    top: 20px;
+}
+.product2-item{
+    border: 1px solid #ccc;
+    height: 300px;
+    position: relative;
+    bottom: 300px;
+    left: 500px; 
+}
+.product3-item{
+    border: 1px solid #ccc;
+    height: 300px;
+    position: relative;
+    bottom: 600px;
+    left: 1000px; 
+}
+.product4-item{
+    border: 1px solid #ccc;
+    height: 300px;
+    position: relative;
+    bottom: 580px;
+}
+.product5-item{
+    border: 1px solid #ccc;
+    height: 300px;
+    position: relative;
+    bottom: 290px;
+    left: 500px; 
+}
+.product6-item{
+    border: 1px solid #ccc;
+    height: 300px;
+    position: relative;
+    bottom: 290px;
+    left: 500px;
+    
+}
+.product7-item{
+    border: 1px solid #ccc;
+    position: relative;
+    top: 60px;
+    left:-500px;
+}
+.Clothes{
+    text-align: center;
+    position: relative;
+    top: 100px;
+    font-size: 24px;
+    color: #666;
+}
+.footer{
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    top: 150px;
+    font-size: 14px;
+    color: #666;
+}
+img{
+       position: relative;
+    left: 30%;
+}
+@media (max-width: 768px) {
+    .nav-logo{
+        position: relative;
+        left: -30px;
+    }
+    .Shoes {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .navigation .nav-links{
+        position: relative;
+        left: 10%;
+        display: block;
+    }
+    .nav-button button{
+        position: relative;
+       left: 50px;
+        bottom: 50px;
+    }
+    input[type="text"]{
+           position: relative;
+       left: -70px;
+       
+    }
+    .product2-item, .product3-item, .product4-item, .product5-item, .product6-item, .product7-item{
+    left: 0;
+        bottom: 10px;
+        top: 35px;
+        
+    }
+    .Clothes{
+        position: relative;
+        top: 320px;
+    }
+    .footer{
+        position: relative;
+        top: 300px;
+    }
+    
+  
+}
